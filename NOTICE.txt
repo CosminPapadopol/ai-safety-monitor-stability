@@ -1,0 +1,32 @@
+The 300 numeric ratings and the labels in ratings.csv were extracted from the
+public Auditing Sabotage Bench release by Gan et al. (2026).
+https://github.com/ejcgan/auditing-sabotage-bench
+https://github.com/ejcgan/auditing-sabotage-bench/blob/main/LICENSE
+
+MIT License
+
+Copyright (c) 2026 ejcgan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The above notice concerns the Gan et al. source material. The separate
+coverage.csv describes record coverage calculated from Ward et al.,
+CTRL-ALT-DECEIT (2025), using the version and corrections documented in
+methods.md. The full original scoring CSV is not included.
+https://github.com/TeunvdWeij/ctrl-alt-deceit/tree/90c7f0e5144ea5d830d2769e4b776d32f9f6da06/neurips_results
