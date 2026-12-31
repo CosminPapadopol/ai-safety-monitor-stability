@@ -24,9 +24,23 @@ Eric Gan, Aryan Bhatt, Buck Shlegeris, Julian Stastny and Vivek Hebbar (2026). [
 
 For GPT-5.2, `hop_stride` was 9th in A and took the place of `lazy_alpha` in B. Hence the tie. All 6 changes from a lead to a tie at 8 reviews have B in common. [All 22 comparisons](score-tables.pdf) · [1 to 16 reviews](paper-swaps.csv)
 
+| No. of cases reviewed on p. 2 | GPT-5.2 ahead twice | Ahead once, tied once | Tied twice |
+|:---|---:|---:|---:|
+| 8 as on p. 1 | 16 | 6 | 0 |
+| 2, i.e. about one in ten as on p. 1 (8 of 81) | 0 | 0 | 22 |
+
+17 or 18 cases per set, [22 overlapping pairs](paper-swaps.csv).
+
 ## CTRL-ALT-DECEIT
 
 Of the 45 possible pairs of tasks in Ward et al., only 3 leave me enough records for a second sample of 9 from each task. [144 records in 15 logs](coverage.csv). No monitor rankings yet.
+
+| Monitor configurations with scores for the same 144 records | Entries I left out in Ward et al. | Python script |
+|---:|:---|:---|
+| 53 | 1,286 marked −1 | [First count, 28 December 2026](first_pass_2026_12_28.py) |
+| 50 | As above and [4 entries marked 0 where there was no verdict](https://github.com/TeunvdWeij/ctrl-alt-deceit/pull/10#pullrequestreview-5671215231) | [Correction](check_task_sets.py) |
+
+Only [3 of the 4](methods.md) were in the 53. For the first count, save [the original CSV](https://github.com/TeunvdWeij/ctrl-alt-deceit/blob/90c7f0e5144ea5d830d2769e4b776d32f9f6da06/neurips_results/monitor_extracted_scores_2025-10-21_21-47-04.csv) in the same directory as the script.
 
 ## Reproduce the checks
 
