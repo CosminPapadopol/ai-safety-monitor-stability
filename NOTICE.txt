@@ -1,6 +1,34 @@
-The 300 numeric ratings and the labels in ratings.csv were extracted from the
-public Auditing Sabotage Bench release by Gan et al. (2026).
-https://github.com/ejcgan/auditing-sabotage-bench
+Data sources and licence
+
+coverage.csv (p. 1)
+
+Francis Rhys Ward, Teun van der Weij, Hanna Gábor, Sam Martin, Raja Mehta
+Moreno, Harel Lidar, Louis Makower, Thomas Jodrell and Lauren Robson (2025).
+CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D. NeurIPS 2025.
+https://arxiv.org/abs/2511.09904
+
+Original file (not distributed here)
+monitor_extracted_scores_2025-10-21_21-47-04.csv
+https://github.com/TeunvdWeij/ctrl-alt-deceit/tree/90c7f0e5144ea5d830d2769e4b776d32f9f6da06/neurips_results
+
+Extract of 10,424 rows. For the 4 missing verdicts see methods.md and
+the review of pull request no. 10
+https://github.com/TeunvdWeij/ctrl-alt-deceit/pull/10#pullrequestreview-5671215231
+
+ratings.csv (p. 2)
+
+Eric Gan, Aryan Bhatt, Buck Shlegeris, Julian Stastny and Vivek Hebbar
+(2026). Auditing Sabotage Bench: A Benchmark for Detecting and Fixing
+Research Sabotage in ML Codebases. arXiv:2604.16286.
+https://arxiv.org/abs/2604.16286
+
+Case names, labels and 300 ratings (20 cases × 5 ratings × 3 models)
+https://github.com/ejcgan/auditing-sabotage-bench/tree/03cc4f354a2eaaf7f756964a6d45afd0ed6e0f2f/results/ground_truth
+
+Calculation of the scores from the ratings, metrics.py, lines 224–229
+https://github.com/ejcgan/auditing-sabotage-bench/blob/03cc4f354a2eaaf7f756964a6d45afd0ed6e0f2f/results/plot/metrics.py#L224-L229
+
+Licence for the source material of Gan et al.
 https://github.com/ejcgan/auditing-sabotage-bench/blob/main/LICENSE
 
 MIT License
@@ -24,9 +52,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-The above notice concerns the Gan et al. source material. The separate
-coverage.csv describes record coverage calculated from Ward et al.,
-CTRL-ALT-DECEIT (2025), using the version and corrections documented in
-methods.md. The full original scoring CSV is not included.
-https://github.com/TeunvdWeij/ctrl-alt-deceit/tree/90c7f0e5144ea5d830d2769e4b776d32f9f6da06/neurips_results
